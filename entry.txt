@@ -1,0 +1,1 @@
+git blame says the Friday prod outage is your 16:47 commit. I reverted you per runbook. You are the incident now. See you Monday.
